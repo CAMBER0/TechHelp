@@ -1,4 +1,7 @@
 {
+  "scripts": {
+    "build": "npm --prefix desktop run build"
+  },
   "dependencies": {
     "react": "^19.3.0",
     "react-dom": "^19.3.0"
