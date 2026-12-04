@@ -229,7 +229,7 @@ function App() {
   const [completedUnits, setCompletedUnits] = useState<Record<number, number[]>>({ 1: [], 2: [], 3: [], 4: [] });
   const [questionIndex, setQuestionIndex] = useState(0);
   const [selectedAnswer, setSelectedAnswer] = useState<number | null>(null);
-  const [displayName, setDisplayName] = useState('Cormac Waterford');
+  const [displayName, setDisplayName] = useState('Test User');
   const [remindersEnabled, setRemindersEnabled] = useState(true);
   const [preferencesSaved, setPreferencesSaved] = useState(false);
   const [profileOpen, setProfileOpen] = useState(false);
